@@ -1,0 +1,63 @@
+.lessons-page {
+  width: min(1120px, 100% - 40px);
+  margin: 0 auto;
+  padding: clamp(24px, 5vw, 64px) 0 96px;
+  color: #101331;
+}
+.lessons-heading { max-width: 720px; margin: 0 auto clamp(36px, 7vw, 76px); text-align: center; }
+.lessons-kicker { margin: 0 0 8px; color: #283dd5; font: 700 11px/1.3 Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+.lessons-heading h1, .lesson-section-heading h2 { margin: 0; font-family: Inter, sans-serif; letter-spacing: -.045em; }
+.lessons-heading h1 { font-size: clamp(34px, 6vw, 64px); line-height: 1.05; }
+.lessons-heading > p:last-child { color: #565971; font-size: 16px; }
+.lesson-specimens, .mix-sign-study, .lesson-resource-section, .lesson-brief-section { margin: 0 auto clamp(46px, 7vw, 88px); }
+.lesson-section-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 20px; }
+.lesson-section-heading h2 { font-size: clamp(26px, 4vw, 42px); line-height: 1.08; }
+.lesson-section-heading > p { max-width: 390px; margin: 0 0 3px; color: #565971; }
+.wave-specimen-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.wave-specimen { position: relative; min-width: 0; padding: 10px; border: 1px solid #dfe1ea; border-radius: 14px; background: #fff; }
+.wave-specimen .proof { overflow: hidden; }
+.wave-specimen .proof-svg { display: block; width: 100%; height: auto; }
+.wave-specimen > span { display: block; padding: 7px 8px 2px; color: #62657b; font-size: 12px; }
+.arabic-word-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.arabic-word-card { min-width: 0; padding: 8px; border: 1px solid #dfe1ea; border-radius: 14px; background: #fff; }
+.arabic-word-card .proof { overflow: hidden; }
+.arabic-word-card .proof-svg { display: block; width: 100%; height: auto; }
+.lesson-open, .lesson-resource-actions button, .sign-controls button { border: 1px solid #283dd5; border-radius: 999px; padding: 10px 16px; background: #283dd5; color: white; font: 600 13px/1.2 Inter, sans-serif; cursor: pointer; }
+.lesson-open { margin-top: 16px; }
+.lesson-open:hover, .lesson-resource-actions button:hover, .sign-controls button:hover { background: #101331; }
+.mix-sign-proof { width: min(760px, 100%); margin: 0 auto; overflow: hidden; border: 1px solid #dfe1ea; border-radius: 16px; background: #fff; }
+.mix-sign-proof .proof-svg { display: block; width: 100%; height: auto; }
+.sign-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin: 16px 0 20px; }
+.sign-cover-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.sign-controls button { padding: 9px 13px; }
+.sign-controls button[aria-pressed="true"] { background: #101331; border-color: #101331; }
+.lesson-narrow-tests { display: flex; flex-direction: column; align-items: center; gap: 6px; margin: 20px auto; font-size: clamp(13px, 2vw, 16px); line-height: 1.4; }
+.lesson-narrow-tests > div { display: block; max-width: 100%; white-space: nowrap; }
+.lesson-narrow-tests bdi { unicode-bidi: isolate; direction: ltr; }
+.lesson-resource-list { border-top: 1px solid #dfe1ea; }
+.lesson-resource-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 20px; padding: 20px 2px; border-bottom: 1px solid #dfe1ea; }
+.lesson-resource-copy h3 { margin: 2px 0 4px; font-size: 19px; line-height: 1.3; }
+.lesson-resource-format { margin: 0; color: #283dd5; font-size: 11px; font-weight: 700; letter-spacing: .08em; }
+.lesson-resource-author { margin: 0 0 9px; color: #676a80; font-size: 13px; }
+.lesson-question { margin: 4px 0 0; color: #343750; }
+.lesson-resource-actions { display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.lesson-resource-actions a { color: #283dd5; font-size: 13px; font-weight: 600; }
+.lesson-resource-actions button { padding: 9px 14px; }
+.lesson-brief-copy { display: grid; gap: 12px; max-width: 850px; padding-left: 22px; color: #343750; line-height: 1.65; }
+.lessons-ar .lessons-heading, .lessons-ar .lesson-brief-copy, .lessons-ar .lesson-question[lang="ar"] { direction: rtl; }
+.lessons-ar .lesson-brief-copy { padding-right: 22px; padding-left: 0; }
+.lessons-ar .lessons-kicker { letter-spacing: 0; text-transform: none; }
+
+@media (max-width: 600px) {
+  .lessons-page { width: calc(100% - 28px); padding-top: 26px; }
+  .lesson-section-heading { display: block; }
+  .lesson-section-heading > p { margin-top: 8px; }
+  .wave-specimen-grid { gap: 8px; }
+  .wave-specimen { padding: 5px; }
+  .arabic-word-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .arabic-word-card { padding: 4px; }
+  .lesson-resource-row { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .lesson-resource-actions { flex-wrap: wrap; }
+  .lesson-narrow-tests { align-items: stretch; }
+  .lesson-narrow-tests > div { width: max-content; max-width: 100%; align-self: center; }
+}
